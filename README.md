@@ -7,6 +7,10 @@
 ![Web paneli](docs/img/web-paneli.png)
 <sub>Web paneli, örnek veriyle çalıştırılmış hali.</sub>
 
+<img src="docs/img/test-duzenegi.jpg" width="320" alt="Kutu düğümünün test düzeneği: ESP32, 4 HC-SR04 sensörü ve röle modülü beyaz bir tablada">
+
+<sub>Kutu düğümünün test düzeneği: klemens kartındaki ESP32, dört HC-SR04 ultrasonik sensör ve röle modülü. Test videosundan alınmış bir karedir.</sub>
+
 ---
 
 ## İçindekiler
