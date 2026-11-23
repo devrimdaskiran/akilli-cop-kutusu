@@ -1,0 +1,20 @@
+{
+  "TB-1": {
+    "name": "Cumhuriyet Meydani",
+    "lat": 38.355,
+    "lon": 38.310,
+    "neighborhood": "Merkez"
+  },
+  "TB-2": {
+    "name": "Battalgazi Parki",
+    "lat": 38.368,
+    "lon": 38.302,
+    "neighborhood": "Battalgazi"
+  },
+  "TB-3": {
+    "name": "Yesiltepe Otobus Duragi",
+    "lat": 38.342,
+    "lon": 38.295,
+    "neighborhood": "Yesiltepe"
+  }
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=Cop Kutusu Web Paneli (Flask)
+After=network.target
+
+[Service]
+Type=simple
+User=samet
+WorkingDirectory=/home/samet/cop_kutusu
+ExecStart=/usr/bin/python3 /home/samet/cop_kutusu/web.py
+Environment=PYTHONUNBUFFERED=1
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
