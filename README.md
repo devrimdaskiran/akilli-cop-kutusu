@@ -1,5 +1,7 @@
 # Akıllı Çöp Kutusu — IoT Tabanlı Kentsel Atık İzleme Sistemi
 
+🌐 **Proje sayfası:** https://devrimdaskiran.github.io/projeler/akilli-cop-konteyneri/ · **Geliştirici:** [Devrim Daşkıran](https://devrimdaskiran.github.io/)
+
 Üniversite bitirme projesi. Sokağa yerleştirilen çöp kutularının doluluğunu, yerinde olup olmadığını ve arıza durumlarını uzaktan izleyen bir sistem. Kutulardaki ESP32'ler kendi aralarında kablosuz mesh ağı kurar, veriler bir köprü ESP32 üzerinden Raspberry Pi 5'e ulaşır, belediye ekipleri de durumu harita ve kartlardan oluşan bir web panelinden görür.
 
 **Amaç:** Araçların her gün tüm güzergâhı dolaşması yerine sadece dolan ya da müdahale gerektiren kutulara gitmesi. Bu sayede yakıt ve iş gücü daha verimli kullanılır, arızalar sahaya çıkmadan tespit edilir.
